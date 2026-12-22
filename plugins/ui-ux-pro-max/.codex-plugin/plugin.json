@@ -1,0 +1,36 @@
+{
+  "name": "ui-ux-pro-max",
+  "version": "0.1.0",
+  "description": "Offline UI/UX design intelligence, adapted from UI UX Pro Max with explicit execution and privacy controls.",
+  "author": {
+    "name": "Next Level Builder (upstream)"
+  },
+  "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design-system",
+    "dashboards",
+    "offline",
+    "accessibility",
+    "data-visualization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "UI UX Pro Max (Offline)",
+    "shortDescription": "Offline UI/UX design intelligence and review",
+    "longDescription": "A privacy-conscious adaptation of UI UX Pro Max with public design catalogs and approval-gated local search code. No online installer, external API, or remote font preview.",
+    "developerName": "Community adaptation",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Design or review a professional dashboard using the offline catalog."
+    ],
+    "websiteURL": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI UX Pro Max"
+  short_description: "Offline UI/UX design intelligence and review"
+  default_prompt: "Use $ui-ux-pro-max to design or review a professional dashboard using the offline catalog."
